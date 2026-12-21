@@ -18,11 +18,6 @@ I love creating fun, helpful, and meaningful projects — from simple calculator
 - Become a software engineer 💻
 - Inspire other students who are just starting out
 
-### 📌 Fun facts:
-- I love designing pins on Pinterest! You can find my account here:
-  https://pin.it/6EDaWqrlU
-- I enjoy learning at my own pace and sharing my progress
-
 ### 💬 Let’s connect!
 Feel free to check out my projects and watch me grow as a developer. You can also leave a ⭐️ or comment on any project you'd like!
 
